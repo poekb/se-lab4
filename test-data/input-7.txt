@@ -1,0 +1,3 @@
+# ALL módban csak elsődleges tároló van tele
+GT4500,1,0,0,0
+TORPEDO,ALL

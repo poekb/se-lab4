@@ -1,0 +1,10 @@
+Tesztelt követelmény,Előfeltételek,A teszt lépései,Elvárt kimenet/eredmény
+a GT4500 torpedóival lehet tüzelni,van legalább 1 torpedó mindkét tárolóban,tüzelünk egy torpedót (SINGLE) - első alkalommal,az elsődleges tároló kerül kilövésre és a fireTorpedo parancs eredménye SUCCESS
+váltakozó tüzelés,van legalább 2 torpedó mindkét tárolóban,tüzelünk kétszer egymás után (SINGLE),első tüzelés elsődlegesből és második tüzelés másodlagosból történik (SUCCESS mindkettő)
+ha az elsődleges tároló üres de a másodlagos nem,van legalább 1 torpedó csak a másodlagos tárolóban,tüzelünk egy torpedót (SINGLE),a másodlagos tároló kerül kilövésre és a fireTorpedo parancs eredménye SUCCESS
+ha a másodlagos tároló üres de az elsődleges nem,van legalább 1 torpedó csak az elsődleges tárolóban és a másodlagos volt utoljára kilőve,tüzelünk egy torpedót (SINGLE),az elsődleges tároló kerül kilövésre és a fireTorpedo parancs eredménye SUCCESS
+ha mindkét tároló üres,nincs torpedó egyik tárolóban sem,tüzelünk egy torpedót (SINGLE),a fireTorpedo parancs eredménye FAIL
+ALL módban mindkét tárolót megpróbáljuk kilőni,van legalább 1 torpedó mindkét tárolóban,tüzelünk torpedóval (ALL),mindkét tároló kerül kilövésre és a fireTorpedo parancs eredménye SUCCESS
+ALL módban csak az elsődleges tároló van tele,van legalább 1 torpedó csak az elsődleges tárolóban,tüzelünk torpedóval (ALL),csak az elsődleges tároló kerül kilövésre és a fireTorpedo parancs eredménye SUCCESS
+ALL módban mindkét tároló üres,nincs torpedó egyik tárolóban sem,tüzelünk torpedóval (ALL),a fireTorpedo parancs eredménye FAIL
+SINGLE módban kétszer lövünk az első tárolóból,2 torpedó az első tárolóban ,kétszer tüzelünk a torpedóval (SINGLE),mindkettő parancs eredménye SUCCESS
