@@ -1,0 +1,5 @@
+# másodlagos tároló üres, elsődleges nem, másodlagos volt utoljára kilőve
+GT4500,2,0,1,0
+TORPEDO,SINGLE
+TORPEDO,SINGLE
+TORPEDO,SINGLE

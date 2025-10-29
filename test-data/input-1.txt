@@ -1,0 +1,3 @@
+# van legalább 1 torpedó mindkét tárolóban - első alkalommal
+GT4500,1,0,1,0
+TORPEDO,SINGLE
